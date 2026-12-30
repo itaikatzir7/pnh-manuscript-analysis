@@ -1,6 +1,6 @@
 # PNH manuscript analysis software
 
-Private repository for manuscript review; prepared 6 October 2026. Contains exactly the three programs selected by Itai Katzir from the local GIT folder. This is not yet release v1.0.0, and no DOI has been assigned.
+Repository for manuscript review; prepared 6 October 2026. Contains exactly the three programs selected by Itai Katzir from the local GIT folder. This is not yet release v1.0.0, and no DOI has been assigned.
 
 | Program | Included source | Role |
 | --- | --- | --- |
